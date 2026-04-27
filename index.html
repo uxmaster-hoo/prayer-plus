@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <meta name="theme-color" content="#3182F6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>기도 더하기</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { height: 100%; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+          'Pretendard', 'Noto Sans KR', 'Segoe UI', sans-serif;
+        background: #F2F4F6;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root {
+        max-width: 480px;
+        margin: 0 auto;
+        min-height: 100vh;
+        background: #F2F4F6;
+        position: relative;
+        overflow-x: hidden;
+      }
+      input, textarea, button { font-family: inherit; }
+      button { cursor: pointer; border: none; background: none; }
+      textarea { resize: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
